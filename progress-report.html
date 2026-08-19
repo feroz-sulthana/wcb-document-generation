@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Worker Progress Report - WCB Manitoba (demo)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="controls">
+    <h1>Worker Progress Report - dynamic document demo</h1>
+    <p>This page is generated entirely from a JavaScript data object. Switch the sample data set below to see the checkboxes, free-text fields, pain scale and page count all update automatically.</p>
+    <label for="dataset-select">Sample data set:</label>
+    <select id="dataset-select"></select>
+    <button id="refresh-btn" type="button">Re-render</button>
+    <div class="meta">Try Sample 2 (longer text) vs Sample 3 (mostly blank) to see the page count change.</div>
+  </div>
+
+  <div id="report-root"></div>
+
+  <script src="paginate.js"></script>
+  <script src="data/progress-data.js"></script>
+  <script src="progress-report.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Medical & Travel Expense Request - WCB Manitoba (demo)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="controls">
+    <h1>Medical &amp; Travel Expense Request - dynamic document demo</h1>
+    <p>Every table on this page is built from a JavaScript array. Switch data sets to see rows appear/disappear, empty tables collapse to a placeholder row, and extra pages get added automatically as the data grows.</p>
+    <label for="dataset-select">Sample data set:</label>
+    <select id="dataset-select"></select>
+    <button id="refresh-btn" type="button">Re-render</button>
+    <div class="meta">Try Sample 2 (many rows in every table, forces a 3rd page) vs Sample 3 (only 2 categories used).</div>
+  </div>
+
+  <div id="report-root"></div>
+
+  <script src="paginate.js"></script>
+  <script src="data/expense-data.js"></script>
+  <script src="expense-report.js"></script>
+</body>
+</html>
